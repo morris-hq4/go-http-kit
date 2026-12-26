@@ -1,0 +1,7 @@
+# go-http-kit (morris-hq4) local ignores
+*.bak
+*.swp
+*.log
+.DS_Store
+bin/
+*.test
